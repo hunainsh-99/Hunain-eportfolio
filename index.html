@@ -3,171 +3,458 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Hunain Sheikh's WRIT 2201 ePortfolio showcasing technical communication, research, collaboration, and reflection.">
-<title>Hunain Sheikh | WRIT 2201 ePortfolio</title>
+<meta name="description" content="Hunain Sheikh's WRIT 2201 portfolio: technical communication, research, collaboration, and the Nikon Coolpix S9 Fast Fix repair guide.">
+<meta name="theme-color" content="#f1f1ed">
+<title>Hunain Sheikh — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#17212b;--muted:#5d6a75;--paper:#f6f7f8;--card:#fff;--line:#e3e7ea;--accent:#176b63;--accent2:#dcefeb;--max:1080px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
-a:hover{color:#0b4943}
-header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{max-width:var(--max);margin:auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.brand{font-weight:800;letter-spacing:-.03em;color:var(--ink);text-decoration:none}
-nav{display:flex;gap:20px;flex-wrap:wrap}nav a{font-size:.92rem;font-weight:650;text-decoration:none;color:#40505b}
-nav a:hover{color:var(--accent)}
-main{max-width:var(--max);margin:auto;padding:0 24px 70px}
-.hero{padding:86px 0 64px;display:grid;grid-template-columns:1.4fr .6fr;gap:40px;align-items:center}
-.eyebrow{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--accent)}
-h1{font-size:clamp(2.7rem,6vw,5rem);line-height:1.02;letter-spacing:-.06em;margin:12px 0 18px}
-h2{font-size:clamp(1.8rem,4vw,2.5rem);letter-spacing:-.045em;line-height:1.15;margin:0 0 16px}
-h3{font-size:1.18rem;line-height:1.3;margin:0 0 10px}
-.lead{font-size:1.18rem;color:#43515c;max-width:680px}
-.hero-card{background:var(--accent2);border-radius:28px;padding:28px;min-height:230px;display:flex;flex-direction:column;justify-content:space-between}
-.monogram{width:76px;height:76px;border-radius:22px;background:var(--accent);color:white;display:grid;place-items:center;font-size:1.65rem;font-weight:800;letter-spacing:-.06em}
-.hero-card p{margin:18px 0 0;color:#214d48;font-weight:650}
-.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
-.pill{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.82rem;color:#40505b}
-section{padding:58px 0;border-top:1px solid var(--line)}
-.section-intro{color:var(--muted);max-width:760px;margin:0 0 28px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 8px 24px rgba(20,35,45,.035)}
-.card p:last-child{margin-bottom:0}
-.kicker{color:var(--accent);font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;font-weight:800}
-.meta{color:var(--muted);font-size:.92rem}
-ul,ol{padding-left:22px}
-li{margin:6px 0}
-figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
-figure img{width:100%;height:auto;display:block}
-figcaption{padding:12px 15px;color:var(--muted);font-size:.88rem}
-.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}
-.callout{border-left:4px solid var(--accent);background:#edf5f3;padding:18px 22px;border-radius:0 14px 14px 0;margin:22px 0}
-.steps{counter-reset:step;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
-.step strong{display:block;color:var(--accent);font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
-footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;color:var(--muted);font-size:.9rem}
-.button{display:inline-block;background:var(--accent);color:#fff;padding:11px 17px;border-radius:999px;text-decoration:none;font-weight:700;margin-top:10px}
-.button:hover{background:#0b4943;color:#fff}
-@media(max-width:760px){.hero{grid-template-columns:1fr;padding:56px 0 42px}.grid,.gallery{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.nav{align-items:flex-start;flex-direction:column;gap:8px}nav{gap:12px}nav a{font-size:.85rem}}
-@media(max-width:440px){main{padding-left:17px;padding-right:17px}.steps{grid-template-columns:1fr}.nav{padding-left:17px;padding-right:17px}}
+:root{
+  --bg:#f1f1ed;
+  --paper:#ffffff;
+  --paper-2:#e8e9e4;
+  --ink:#171817;
+  --muted:#676b66;
+  --quiet:#8c918a;
+  --line:#dfe1da;
+  --accent:#3858f5;
+  --accent-soft:#e9edff;
+  --max:1240px;
+  --mono:'DM Mono',monospace;
+  --sans:'DM Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --display:'Sora','DM Sans',sans-serif;
+  --serif:'DM Sans',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--accent);color:white}
+a{color:var(--accent);text-decoration:none;transition:color .2s ease,opacity .2s ease}
+a:hover{color:#152bb3}
+button,a{-webkit-tap-highlight-color:transparent}
+.skip-link{position:absolute;left:16px;top:-60px;z-index:200;background:#111;color:#fff;padding:10px 14px;border-radius:8px}
+.skip-link:focus{top:12px}
+.progress{position:fixed;z-index:150;top:0;left:0;height:3px;width:0;background:var(--accent)}
+.site-header{position:sticky;top:0;z-index:100;background:rgba(241,241,237,.86);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid rgba(23,24,23,.08)}
+.nav-wrap{max-width:var(--max);margin:auto;padding:0 32px;min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);font:700 .82rem/1 var(--display);letter-spacing:-.035em;white-space:nowrap}
+.brand-mark{width:30px;height:30px;display:grid;place-items:center;background:var(--ink);border-radius:10px;color:white;font:700 .8rem var(--display)}
+.nav-links{display:flex;align-items:center;gap:clamp(14px,2.3vw,30px)}
+.nav-links a{font:500 .72rem var(--mono);letter-spacing:-.025em;color:#5e625d;white-space:nowrap}
+.nav-links a:hover,.nav-links a[aria-current="location"]{color:var(--ink)}
+.nav-contact{padding:10px 15px;border-radius:999px;background:var(--ink);color:#fff!important}
+.nav-contact:hover{background:var(--accent);color:white!important}
+main{max-width:var(--max);margin:auto;padding:0 32px 76px}
+.hero{min-height:calc(100svh - 76px);display:grid;grid-template-columns:1.08fr .92fr;align-items:stretch;gap:16px;padding:30px 0 54px;position:relative}
+.hero-copy{display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2;padding:clamp(34px,5.3vw,76px);background:var(--paper);border:1px solid var(--line);border-radius:28px;min-height:570px;box-shadow:0 8px 36px rgba(25,28,24,.035)}
+.eyebrow,.section-index,.micro-label{font:500 .67rem/1.5 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:28px}
+.eyebrow:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+h1{font:650 clamp(3.9rem,8vw,7.4rem)/.98 var(--display);letter-spacing:-.095em;margin:0 0 25px;max-width:750px}
+h1 .serif-word{font:inherit;letter-spacing:inherit;color:var(--accent)}
+.hero-lead{font-size:clamp(1rem,1.35vw,1.15rem);line-height:1.75;color:#60645f;max-width:520px;margin:0}
+.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:18px;margin-top:32px}
+.primary-link{display:inline-flex;align-items:center;gap:14px;padding:14px 19px;border-radius:999px;background:var(--accent);color:#fff;font-size:.82rem;font-weight:700;transition:transform .25s,box-shadow .25s}
+.primary-link:hover{color:white;transform:translateY(-3px);box-shadow:0 12px 26px rgba(56,88,245,.22)}
+.primary-link span{font-size:1.1rem}
+.text-link{font:500 .71rem var(--mono);color:#535851}
+.text-link:hover{color:var(--accent)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:46px}
+.hero-meta span{padding:8px 11px;border:1px solid var(--line);border-radius:999px;color:#666b65;background:#fafbf8;font:400 .61rem var(--mono);letter-spacing:-.025em;text-transform:uppercase}
+.hero-art{position:relative;min-height:570px;display:grid;place-items:stretch;isolation:isolate;overflow:hidden;border-radius:28px;background:#dce1f0;border:1px solid #d5d9e8}
+.orb-glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 35%,rgba(255,255,255,.6),transparent 55%);z-index:-1}
+.orb{position:absolute;inset:0;width:100%;height:100%;max-width:none;aspect-ratio:auto;border-radius:0;overflow:hidden;background:linear-gradient(145deg,#dfe5f9,#a9b6df);box-shadow:none;animation:none}
+.orb:before{content:"";position:absolute;inset:0;border-radius:0;background:linear-gradient(180deg,rgba(18,25,46,.02) 35%,rgba(18,25,46,.35));mix-blend-mode:normal;z-index:3;pointer-events:none}
+.orb:after{display:none}
+.orb-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 28%;border-radius:0;filter:none;opacity:1;mix-blend-mode:normal;mask-image:none}
+.orb-core,.orbit,.orbit-dot{display:none}
+.float-note{position:absolute;z-index:8;padding:10px 13px;border:1px solid rgba(255,255,255,.62);border-radius:999px;background:rgba(255,255,255,.76);backdrop-filter:blur(12px);color:#252a35;font:500 .61rem/1.2 var(--mono);letter-spacing:-.02em;text-transform:uppercase;box-shadow:0 5px 18px rgba(23,24,23,.07)}
+.float-note.note-one{top:22px;left:22px}
+.float-note.note-two{right:22px;top:22px}
+.float-note.note-three{left:22px;bottom:22px}
+.orb-caption{position:absolute;right:22px;bottom:23px;color:#fff;text-align:right;font:500 .61rem/1.6 var(--mono);letter-spacing:.01em;text-transform:uppercase;z-index:8}
+section{padding:clamp(64px,8vw,105px) 0;border-top:1px solid var(--line);position:relative}
+section:first-of-type{border-top:0}
+.section-head{display:grid;grid-template-columns:.34fr 1fr;gap:24px;margin-bottom:34px;align-items:start}
+.section-index{padding-top:10px;color:var(--quiet)}
+.section-index strong{display:block;color:var(--accent);font-weight:500;margin-bottom:8px}
+h2{font:650 clamp(2.5rem,5.8vw,5.2rem)/1.02 var(--display);letter-spacing:-.08em;margin:0;color:var(--ink)}
+h2 .serif-word{font:inherit;letter-spacing:inherit;color:var(--accent)}
+.section-deck{font-size:1rem;color:#666b65;max-width:770px;margin:16px 0 0;line-height:1.8}
+.about-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:14px;align-items:stretch}
+.about-copy{padding:clamp(25px,4vw,42px);border:1px solid var(--line);background:var(--paper);border-radius:22px}
+.about-copy p{color:#5f645e;margin:0 0 17px;max-width:700px}
+.pull-quote{position:relative;margin:0;padding:clamp(28px,4vw,45px);border:1px solid #252a35;border-radius:22px;background:#20242d;color:#fff;font:600 clamp(1.45rem,2.5vw,2.15rem)/1.35 var(--display);letter-spacing:-.05em;display:flex;flex-direction:column;justify-content:space-between;min-height:270px}
+.pull-quote:before{display:none}
+.about-facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+.fact{padding:17px 18px;background:#f4f5f1;border:1px solid #eaebe6;border-radius:14px}
+.fact strong{display:block;font:650 .92rem var(--display);letter-spacing:-.03em;color:var(--ink)}
+.fact span{display:block;margin-top:3px;color:var(--muted);font:400 .62rem var(--mono);text-transform:uppercase}
+.project-shell{overflow:hidden;border-radius:24px;background:#1d222c;color:#fff;border:1px solid #1d222c;box-shadow:0 15px 35px rgba(23,24,23,.06)}
+.project-banner{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:25px;padding:clamp(28px,5vw,60px);min-height:340px;background:radial-gradient(circle at 85% 20%,rgba(93,119,255,.28),transparent 34%),#20242d}
+.project-kicker{font:500 .65rem var(--mono);letter-spacing:.025em;text-transform:uppercase;color:#9ca8db;margin-bottom:16px}
+.project-banner h4{font:650 clamp(2.5rem,5.5vw,5.3rem)/.98 var(--display);letter-spacing:-.085em;margin:0 0 20px}
+.project-banner h4 em{font-style:normal;color:#9eaeff}
+.project-banner p{max-width:510px;color:#c1c5cf;margin:0;font-size:.96rem;line-height:1.75}
+.project-visual{min-height:250px;display:grid;place-items:center;position:relative;background:radial-gradient(circle,rgba(158,174,255,.18),transparent 67%)}
+.camera-orbit{width:min(75%,300px);aspect-ratio:1;border:1px solid rgba(190,200,255,.32);border-radius:50%;display:grid;place-items:center;position:relative;background:radial-gradient(circle,rgba(158,174,255,.15),transparent 68%)}
+.camera-orbit:before,.camera-orbit:after{content:"";position:absolute;inset:11%;border:1px solid rgba(190,200,255,.24);border-radius:50%}
+.camera-orbit:after{inset:22%;border-style:dashed;opacity:.7}
+.camera-glyph{font-size:clamp(4rem,8vw,6.8rem);filter:grayscale(1);opacity:.92;text-shadow:0 0 40px rgba(255,255,255,.2)}
+.project-facts{position:relative;display:grid;grid-template-columns:repeat(4,1fr);background:#292e39;border-top:1px solid rgba(255,255,255,.1)}
+.project-fact{padding:21px 25px;border-right:1px solid rgba(255,255,255,.1)}
+.project-fact:last-child{border-right:0}
+.project-fact strong{display:block;font:650 clamp(1.35rem,2.3vw,2rem) var(--display);letter-spacing:-.05em;color:#fff}
+.project-fact span{font:400 .6rem var(--mono);text-transform:uppercase;letter-spacing:.025em;color:#b1b7c6}
+.project-detail{display:grid;grid-template-columns:.72fr 1.28fr;gap:clamp(28px,5vw,65px);margin-top:44px;align-items:start}
+.project-detail h3,.subheading{font:650 1.5rem/1.2 var(--display);letter-spacing:-.055em;margin:0 0 16px;color:var(--ink)}
+.project-detail p{color:#626760;margin:0 0 15px}
+.project-detail strong{color:#242823}
+.project-detail .side-note{position:sticky;top:115px;border-left:2px solid var(--accent);padding:5px 0 5px 19px;color:#4f5550;font:600 1.04rem/1.55 var(--display);letter-spacing:-.03em;max-width:310px}
+.process{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:30px 0 0}
+.process-card{padding:23px 24px;background:var(--paper);border:1px solid var(--line);border-radius:18px;min-height:185px;transition:transform .3s,border-color .3s,box-shadow .3s}
+.process-card:hover{transform:translateY(-4px);border-color:#b9c4ff;box-shadow:0 10px 25px rgba(32,49,130,.06)}
+.process-no{font:400 .65rem var(--mono);color:var(--accent)}
+.process-card h4{font:650 1.3rem var(--display);letter-spacing:-.05em;margin:28px 0 7px}
+.process-card p{font-size:.88rem;color:#70756e;margin:0}
+.contributions{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:15px}
+.contribution{padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--paper);min-height:170px;transition:border-color .25s,transform .25s,box-shadow .25s}
+.contribution:hover{border-color:#b9c4ff;transform:translateY(-3px);box-shadow:0 9px 24px rgba(32,49,130,.05)}
+.contribution .number{font:400 .64rem var(--mono);color:var(--accent)}
+.contribution h4{font:650 1.12rem var(--display);letter-spacing:-.04em;margin:17px 0 8px}
+.contribution p{font-size:.89rem;color:#6a6f68;margin:0}
+.gallery-head{margin:65px 0 18px;display:flex;align-items:baseline;justify-content:space-between;gap:15px}
+.gallery-head h3{font:650 clamp(1.4rem,2.5vw,2rem) var(--display);letter-spacing:-.06em;margin:0}
+.gallery-head span{font:400 .62rem var(--mono);letter-spacing:0;text-transform:uppercase;color:#777c75}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+figure{margin:0;overflow:hidden;background:var(--paper);border:1px solid var(--line);border-radius:16px;transition:border-color .25s,transform .35s,box-shadow .35s}
+figure:hover{transform:translateY(-4px);border-color:#bdc7ff;box-shadow:0 10px 24px rgba(32,49,130,.07)}
+figure a{display:block;overflow:hidden;background:#e7e8e3}
+figure img{display:block;width:100%;height:auto;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+figure:hover img{transform:scale(1.025)}
+figcaption{padding:12px 14px;font:400 .61rem var(--mono);letter-spacing:0;color:#6e736c;text-transform:uppercase;display:flex;justify-content:space-between;gap:10px}
+figcaption strong{font-weight:500;color:var(--accent)}
+.reflection-band{margin-top:40px;padding:25px 28px;border-radius:16px;border:1px solid #d5dcff;background:var(--accent-soft);color:#535b70}
+.reflection-band strong{display:block;color:#202a52;font:650 1.08rem var(--display);margin-bottom:7px}
+.external-cta{display:inline-flex;align-items:center;gap:12px;margin-top:14px;padding:12px 17px;border-radius:999px;background:var(--ink);color:white;font:500 .67rem var(--mono);transition:background .2s,transform .2s}
+.external-cta:hover{background:var(--accent);color:#fff;transform:translateY(-2px)}
+.portfolio-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
+.portfolio-card{min-height:210px;padding:26px;border:1px solid var(--line);border-radius:18px;background:var(--paper);position:relative;overflow:hidden;transition:transform .3s,border-color .3s,box-shadow .3s}
+.portfolio-card:hover{transform:translateY(-4px);border-color:#bcc7ff;box-shadow:0 10px 24px rgba(32,49,130,.06)}
+.portfolio-card:after{content:"";position:absolute;width:115px;height:115px;border-radius:32px;right:-52px;bottom:-62px;transform:rotate(28deg);background:var(--accent-soft)}
+.portfolio-card h3{font:650 1.2rem var(--display);letter-spacing:-.045em;margin:19px 0 9px}
+.portfolio-card p{font-size:.9rem;color:#6b7069;max-width:490px;margin:0;position:relative;z-index:1}
+.portfolio-card .number{font:400 .63rem var(--mono);color:var(--accent)}
+.reflection-content{display:grid;grid-template-columns:.42fr 1fr;gap:25px}
+.reflection-aside{position:sticky;top:120px;align-self:start;padding:26px;border-radius:18px;background:#20242d;color:white}
+.reflection-aside .project-kicker{color:#aebaff}
+.reflection-aside h3{color:#fff!important}
+.reflection-aside p{font:500 1.1rem/1.5 var(--display);letter-spacing:-.035em;color:#c7cad2;margin:20px 0 0}
+.reflection-list{border:1px solid var(--line);border-radius:18px;background:var(--paper);padding:0 25px}
+.reflection-item{padding:23px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:40px 1fr;gap:16px}
+.reflection-item:last-child{border-bottom:0}
+.reflection-item .n{font:400 .68rem var(--mono);color:var(--accent);padding-top:4px}
+.reflection-item h3{font:650 1.08rem var(--display);margin:0 0 8px;letter-spacing:-.035em}
+.reflection-item p{color:#6b7069;margin:0;font-size:.91rem}
+.thanks{margin-top:35px;padding:clamp(25px,4vw,40px);background:var(--accent);border-radius:20px;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.thanks h3{font:650 clamp(1.5rem,3vw,2.3rem) var(--display);letter-spacing:-.06em;margin:0 0 6px}
+.thanks p{color:rgba(255,255,255,.8);margin:0}
+.back-top{width:44px;height:44px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.5);border-radius:50%;color:#fff;font-size:1.2rem;flex:0 0 auto}
+.back-top:hover{background:white;color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:27px 32px 34px;color:#7a7f78;font:400 .63rem var(--mono);letter-spacing:0;text-transform:uppercase}
+.footer-inner{max-width:var(--max);margin:auto;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.footer-inner .signature{color:#3d423d}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr .82fr;min-height:680px}
+  .hero-copy{padding:34px;min-height:520px}
+  .hero-art{min-height:520px}
+  .section-head{grid-template-columns:.25fr 1fr}
+  .project-detail{grid-template-columns:.55fr 1fr}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:680px){
+  .nav-wrap{min-height:70px;padding:10px 18px;align-items:flex-start;flex-direction:column;justify-content:center;gap:10px}
+  .brand{font-size:.75rem}
+  .nav-links{width:100%;gap:17px;overflow-x:auto;padding:1px 0 4px;scrollbar-width:none}
+  .nav-links::-webkit-scrollbar{display:none}
+  .nav-links a{font-size:.59rem}
+  .nav-contact{padding:7px 11px}
+  main{padding-left:17px;padding-right:17px}
+  .hero{grid-template-columns:1fr;min-height:auto;padding:18px 0 42px;gap:12px}
+  .hero-copy{padding:34px 26px;min-height:490px;border-radius:22px}
+  h1{font-size:clamp(3.7rem,17vw,6rem)}
+  .hero-art{min-height:440px;border-radius:22px}
+  .section-head{grid-template-columns:1fr;gap:10px;margin-bottom:25px}
+  .section-index{padding-top:0}
+  .section-index strong{display:inline;margin-right:8px}
+  .about-layout,.project-banner,.project-detail,.reflection-content{grid-template-columns:1fr}
+  .about-layout{gap:12px}
+  .pull-quote{min-height:225px}
+  .project-banner{gap:0}
+  .project-visual{min-height:225px}
+  .project-facts{grid-template-columns:repeat(2,1fr)}
+  .project-fact:nth-child(2){border-right:0}
+  .project-fact:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.1)}
+  .project-detail{margin-top:35px;gap:17px}
+  .project-detail .side-note,.reflection-aside{position:static;max-width:none}
+  .process{grid-template-columns:1fr}
+  .process-card{min-height:150px}
+  .process-card h4{margin-top:18px}
+  .contributions,.portfolio-grid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .gallery-head{align-items:flex-start;flex-direction:column}
+  .reflection-content{gap:13px}
+  .reflection-list{padding:0 17px}
+  .thanks{align-items:flex-start}
+  footer{padding-left:18px;padding-right:18px}
+  .footer-inner{align-items:flex-start;flex-direction:column;gap:8px}
+}
+@media(max-width:390px){
+  .gallery{grid-template-columns:1fr}
+  .hero-actions{align-items:flex-start;flex-direction:column}
+  .about-facts{grid-template-columns:1fr 1fr}
+  .project-fact{padding:17px}
+  .float-note{font-size:.55rem;padding:8px 10px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+
 </style>
 </head>
 <body>
-<header>
- <div class="nav">
-  <a class="brand" href="#home">HUNAIN SHEIKH</a>
-  <nav aria-label="Main navigation">
-   <a href="#home">Home</a><a href="#fastfix">Fast Fix</a><a href="#portfolio">ePortfolio</a><a href="#reflections">Final Reflections</a>
-  </nav>
- </div>
-</header>
-<main>
-<section class="hero" id="home" style="border:0">
- <div>
-  <div class="eyebrow">WRIT 2201 · Fall 2026</div>
-  <h1>Hunain<br>Sheikh<span style="color:var(--accent)">.</span></h1>
-  <img src="assets/hunain-pic.png" alt="Hunain Sheikh" style="width: 200px; height: auto;">
-  <p class="lead">Information Technology student at York University with an interest in technology, electronics, technical problem-solving, and clear communication.</p>
-  <div class="pills"><span class="pill">Technical communication</span><span class="pill">Research</span><span class="pill">Collaboration</span><span class="pill">Problem-solving</span></div>
- </div>
- <aside class="hero-card">
-  <div class="monogram">HS</div>
-  <div>
-   <div class="kicker">My ePortfolio</div>
-   <p>A collection of my course projects, examples of my work, and reflections on the skills I developed in WRIT 2201.</p>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="#home" aria-label="Hunain Sheikh, home"><span class="brand-mark">H</span> Hunain Sheikh</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#fastfix">Fast Fix project</a>
+      <a href="#portfolio">ePortfolio</a>
+      <a href="#reflections">Reflections</a>
+      
+    </nav>
   </div>
- </aside>
-</section>
+</header>
+<main id="main">
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <div class="eyebrow">YORK UNIVERSITY · WRIT 2201 · FALL 2026</div>
+      <h1 id="hero-title">Information<br><span class="serif-word">Technology</span><br>student<span style="color:var(--accent)">.</span></h1>
+      <p class="hero-lead">I'm Hunain Sheikh, an Information Technology student at York University. I'm interested in computers, electronics, and technical problem-solving.</p>
+      <div class="hero-actions">
+        <a class="primary-link" href="#fastfix">View project <span>↗</span></a>
+        <a class="text-link" href="#about">About me ↓</a>
+      </div>
+      <div class="hero-meta"><span>Technical communication</span><span>Research</span><span>Collaboration</span></div>
+    </div>
+    <div class="hero-art" aria-label="Portrait of Hunain Sheikh">
+      <div class="orb-glow"></div>
+      <div class="float-note note-one">York University</div>
+      <div class="float-note note-two">WRIT 2201</div>
+      <div class="float-note note-three">Fall 2026</div>
+      <div class="orb">
+        <img class="orb-image" src="assets/hunain-pic.png" alt="Portrait of Hunain Sheikh">
+        <div class="orb-core" aria-hidden="true">HS</div>
+        <div class="orbit"></div><div class="orbit orbit-two"></div><div class="orbit-dot"></div>
+      </div>
+      <div class="orb-caption">Hunain Sheikh<br>York University</div>
+    </div>
+  </section>
 
-<section>
- <div class="eyebrow">01 · Introduction</div>
- <h2>About me</h2>
- <p class="section-intro">I'm an IT student at York. I've always been quite interested in computers and electronics, in how they work and in finding practical solutions to technical problems. That interest in technology has been furthered through a lot of hands on experience with MacBooks and other electronic gear over the years.</p>
- <p class="section-intro">I'm still working on my technical, analytical and communication skills as I go through my degree and move towards a career in tech.</p>
- <div class="callout"><strong>Purpose of this portfolio</strong><br>This site is my WRIT 2201 work, such as the 'Fast Fix Repair Project' and this ePortfolio in particular. It demonstrates how I've applied research, technical writing, visual communication, collaboration, and revision. The key thing I've learned is that good communication is about making your information clear, useful and appropriate for your audience.</div>
-</section>
 
-<section id="fastfix">
- <div class="eyebrow">02 · Course project</div>
- <h2>Fast Fix Repair Project</h2>
- <p class="section-intro"><strong>How to Replace the LCD Screen Assembly in a Nikon Coolpix S9.</strong> Working with Gurjaap Badesha, I contributed to the development and review of a repair guide intended to help readers replace a damaged LCD screen assembly on a 2006 Nikon Coolpix S9.</p>
- <div class="grid">
-  <article class="card"><div class="kicker">Purpose</div><h3>Make a technical repair understandable</h3><p>The guide breaks the repair down into nine steps (remove battery and memory card, remove the lens, remove the grip, remove the body, remove the screen, remove the flash, remove the lens mount, remove the camera body, reassemble and test). Tool requirements, photos, actions and warnings are all included.</p></article>
-  <article class="card"><div class="kicker">Project details</div><h3>Repair guide at a glance</h3><p><strong>Device:</strong> Nikon Coolpix S9 (2006)<br><strong>Repair:</strong> LCD screen assembly replacement<br><strong>Difficulty:</strong> Moderate<br><strong>Estimated time:</strong> 30 minutes<br><strong>Tools:</strong> Phillips #00 screwdriver and plastic pry tool</p></article>
- </div>
- <h3 style="margin-top:30px">The repair process</h3>
- <div class="steps">
-  <div class="step"><strong>Steps 1–2</strong>Remove the battery, memory card, and external screws.</div>
-  <div class="step"><strong>Steps 3–4</strong>Separate the casings and disconnect the ribbon cable.</div>
-  <div class="step"><strong>Steps 5–7</strong>Remove the old LCD, position the replacement, and reconnect the cable.</div>
-  <div class="step"><strong>Steps 8–9</strong>Reassemble the casing and test the camera.</div>
- </div>
- <h3 style="margin-top:34px">My contributions</h3>
- <div class="grid">
-  <article class="card"><h3>Reviewing and proofreading</h3><p>I went through the project drafts, checked the content against the brief and made amendments to improve clarity and consistency. On 19th October I spent one hour reviewing and refining the proposal, followed by 30 minutes proofreading and applying the instructor's feedback.</p></article>
-  <article class="card"><h3>Responding to feedback</h3><p>Our original battery replacement proposal was knocked back on the grounds that it was too simple. We changed the principal topic to LCD assembly replacement and resubmitted the proposal. I did a proof read on the revised version and tweaked the alternative topics.</p></article>
-  <article class="card"><h3>Team communication</h3><p>Our Team Charter set out the expectations around communication, how we'd divide tasks, internal deadlines, document collaboration and how we'd deal with any disagreements that arose. I put in the content, I did the drafting and I provided feedback as the project progressed.</p></article>
-  <article class="card"><h3>Version control</h3><p>We had a version table which recorded project changes, member contributions, dates and time spent. That went a long way to making the work transparent and enabled a degree of accountability across the team.</p></article>
- </div>
- <h3 style="margin-top:34px">Examples from the repair manual</h3>
- <p class="section-intro">These are actual screenshots from the Nikon Coolpix S9 repair manual (supplied as a 9 page PDF). They show the real step layouts, the actual photographs, the actual instructions and the actual cautions from the manual.</p>
- <div class="gallery">
-  <figure><img src="assets/actual-manual-step-1.png" alt="Actual Nikon Coolpix S9 repair manual screenshot, page 1"><figcaption><strong>Step 1 </strong> </figcaption></figure>
-  <figure><img src="assets/actual-manual-step-2.png" alt="Actual Nikon Coolpix S9 repair manual screenshot, page 2"><figcaption><strong>Step 2 </strong> </figcaption></figure>
-  <figure><img src="assets/actual-manual-step-3.png" alt="Actual Nikon Coolpix S9 repair manual screenshot, page 3"><figcaption><strong>Step 3 </strong> </figcaption></figure>
-  <figure><img src="assets/actual-manual-step-4.png" alt="Actual Nikon Coolpix S9 repair manual screenshot, page 4"><figcaption><strong>Step 4 </strong> </figcaption></figure>
-  <figure><img src="assets/actual-manual-step-5.png" alt="Actual Nikon Coolpix S9 repair manual screenshot, page 5"><figcaption><strong>Step 5  </strong> </figcaption></figure>
-  <figure><img src="assets/actual-manual-step-6.png" alt="Actual Nikon Coolpix S9 repair manual screenshot, page 6"><figcaption><strong>Step 6  </strong> </figcaption></figure>
-  <figure><img src="assets/actual-manual-step-7.png" alt="Actual Nikon Coolpix S9 repair manual screenshot, page 7"><figcaption><strong>Step 7 </strong> </figcaption></figure>
-  <figure><img src="assets/actual-manual-step-8.png" alt="Actual Nikon Coolpix S9 repair manual screenshot, page 8"><figcaption><strong>Step 8 </strong> </figcaption></figure>
-  <figure><img src="assets/actual-manual-step-9.png" alt="Actual Nikon Coolpix S9 repair manual screenshot, page 9"><figcaption><strong>Step 9 </strong> </figcaption></figure>
- </div>
- <h3 style="margin-top:34px">Reflection and learning</h3>
- <p>This project taught me that technical knowledge in itself is not sufficient to produce a useful set of instructions. You have to think about what the reader already knows, you have to present the actions in a logical sequence and you have to use photographs and warnings where they will help to make the process easier to understand.</p>
- <p>One of the problems we had was in the aftermath of the initial proposal being rejected. We changed the subject of the repair and resubmitted. I learned to take feedback on board as a means of improving the project and to be far more mindful of the client's requirements prior to submitting anything.</p>
- <p>My strengths in this project have been attention to detail, reviewing the written work and spotting areas that needed clarification. I'd like to continue to work on my early stage planning and time management so that there is adequate time for review prior to deadline.</p>
- <h3>Application to future work</h3>
- <p>These are skills which are obviously of relevance to IT support and technical type roles where you're going to be documenting troubleshooting, explaining to non-technical people what's going on, keeping records and so on. I can absolutely use the same approach when I'm writing up technical reports, when I'm documenting processes and when I'm explaining solutions in the future in the various courses and in my professional work.</p>
- <div class="callout"><strong>Published repair guide</strong><br><a href="https://www.ifixit.com/Guide/Nikon+Coolpix+S9+LCD+Screen+Replacement/248715" target="_blank" rel="noopener noreferrer">View our Nikon Coolpix S9 LCD Screen Replacement guide on iFixit</a></div>
-</section>
+  <section id="about" aria-labelledby="about-title">
+    <div class="section-head">
+      <div class="section-index"><strong>01 / About</strong> Background</div>
+      <div><h2 id="about-title">About me</h2><p class="section-deck">My background, interests, and the work included in this portfolio.</p></div>
+    </div>
+    <div class="about-layout">
+      <div class="about-copy">
+        <p>I'm an IT student at York. I've always been quite interested in computers and electronics, in how they work and in finding practical solutions to technical problems. I have also gained hands-on experience with MacBooks and other electronic devices.</p>
+        <p>I'm still working on my technical, analytical and communication skills as I go through my degree and move towards a career in tech.</p>
+        <p>This site brings together my WRIT 2201 work, including the Fast Fix Repair Project and the development of this ePortfolio. It demonstrates how I've applied research, technical writing, visual communication, collaboration, and revision.</p>
+        <div class="about-facts">
+          <div class="fact"><strong>York University</strong><span>Information Technology</span></div>
+          <div class="fact"><strong>WRIT 2201</strong><span>Fall 2026</span></div>
+        </div>
+      </div>
+      <aside class="pull-quote"><div class="micro-label" style="color:#aebaff">Areas of interest</div><div>Computers, electronics, and technical problem-solving.</div></aside>
+    </div>
+  </section>
 
- <section id="portfolio">
- <div class="eyebrow">03 · Course project</div>
- <h2>ePortfolio Development</h2>
- <p class="section-intro">This ePortfolio is itself a course project. Its purpose is to present my work and learning in a format that is accessible to an external audience, including potential employers.</p>
- <div class="grid">
-  <article class="card"><h3>Audience and purpose</h3><p>I thought about what a potential employer would want to know: my background, what I'd done, the role I'd played and the skills that were demonstrated in the examples.</p></article>
-  <article class="card"><h3>Organization</h3><p>I've structured the website with a home page, a Fast Fix project page, an ePortfolio project page and final reflections so that people can find what they're looking for without having to search through one long document.</p></article>
-  <article class="card"><h3>Evidence</h3><p>I used examples from the repair manual to back up the descriptions of technical writing, visual communication, safety instructions and revision rather than just making general statements.</p></article>
-  <article class="card"><h3>Visual communication</h3><p>I used headings, short sections, page images and consistent styling to make it easier to scan and understand.</p></article>
- </div>
- <h3 style="margin-top:30px">Reflection and learning</h3>
- <p>Developing this portfolio has helped me see that a portfolio is much more than a collection of assignments you've completed. It's about selecting the right evidence, explaining why it is relevant and important, and linking the academic experience to the skills you take into the workplace.</p>
- <p>I've also learned that the way information is visually presented has a huge impact on how people use it. Good navigation, well-structured sections, and appropriate images can make a piece of writing far more accessible. I'm keen to keep developing my visual design skills and my ability to choose layouts that suit the document's purpose.</p>
- <h3>Application to future work</h3>
- <p>I can apply these skills when writing reports, presenting research, project documentation and all the various types of professional writing. I can of course keep this portfolio updated as I go through the rest of my course and as I gain further experience.</p>
-</section>
+  <section id="fastfix" aria-labelledby="fastfix-title">
+    <div class="section-head">
+      <div class="section-index"><strong>02 / Project</strong> Case study 01</div>
+      <div><h2 id="fastfix-title">Fast Fix:<br><span class="serif-word">Nikon Coolpix S9</span></h2><p class="section-deck">A team technical communication project documenting the replacement of the LCD screen assembly in a Nikon Coolpix S9.</p></div>
+    </div>
 
-<section id="reflections">
- <div class="eyebrow">04 · Looking back</div>
- <h2>Final Reflections</h2>
- <h3>How my understanding of communication changed</h3>
- <p>Right through WRIT 2201 my understanding of research, of writing and of communication has grown. Prior to this course I mostly saw writing as a means of presenting information and explaining ideas. I now appreciate that effective communication also involves thinking about the audience, the purpose of the document, the way the information is organised and how the reader is going to interpret it.</p>
- <h3>Research, writing, and revision</h3>
- <p>The Fast Fix project required us to get to grips with the Nikon Coolpix S9, work out how we'd go about repairing it and what tools we'd need, and of course to include all the safety warnings. I learned that research isn't just about gathering information; it's about assessing whether the information you've found is relevant and sufficiently detailed for the job in hand. Looking at the proposal and then responding to the feedback from the instructor demonstrated to me that the process of revision is a key element of producing quality work.</p>
- <h3>Collaboration and soft skills</h3>
- <p>Working with a mate was all about communication, co-ordinating tasks, giving and taking feedback and managing deadlines. Our Team Charter set out the expectations around responsibilities, communication, internal deadlines and how we would deal with disagreements. When the distribution of work was unequal at the outset of the term we had a chat about it and worked out a clearer division of tasks. That was a useful reminder that effective teamwork is all about accountability and open communication.</p>
- <h3>Challenges and what I learned</h3>
- <p>Our original proposal didn't meet iFixit's expectations and Checkpoint 1 was submitted late. That was a big lesson for us in terms of the need to check requirements early, to plan internal deadlines and to leave time for revisions. The key takeaway was that it's far better to acknowledge a problem and then have a practical plan to deal with it than to just ignore it.</p>
- <h3>Strengths and areas to develop</h3>
- <p>My strengths are attention to detail, reviewing the written material and spotting where things need clarifying. I've also learned that editing and QC are in fact valuable things to do. I'd like to work on my planning and time management as well as my ability to explain technical stuff to people of all experience levels.</p>
- <h3>Applying these skills professionally</h3>
- <p>Communication is key in any technology career. An IT support person will be doing a lot of writing in the course of their job, whether that's documenting the steps they take to resolve a problem for a user or explaining the solution to them. Technical teams will be writing reports, maintaining records, sharing project status and working together. The skills I developed in WRIT 2201 (research, clear technical writing, visual communication, editing/revising and working as part of a team) are all very much relevant to those sorts of roles.</p>
- <h3>Final thoughts</h3>
- <p>WRIT 2201 taught me that effective communication is about more than just getting the facts right. It's about making the information clear, useful and suitable for the people you're communicating with. The Fast Fix project gave me a real opportunity to work on technical communication and collaboration and this ePortfolio has allowed me to present my work and reflect on what I've learned. I plan to continue to develop these skills as part of my progression through university and into my future career.</p>
- <div class="callout"><strong>Thank you for visiting.</strong><br>Thank you for taking the time to explore my work and learning in WRIT 2201.</div>
-</section>
+    <div class="project-shell">
+      <div class="project-banner">
+        <div>
+          <div class="project-kicker">WRIT 2201 · TEAM PROJECT · WITH GURJAAP BADESHA</div>
+          <h4>Nikon Coolpix S9<br><em>LCD replacement.</em></h4>
+          <p>Working with Gurjaap Badesha, I contributed to the development and review of a repair guide intended to help readers replace a damaged LCD screen assembly on a 2006 Nikon Coolpix S9.</p>
+        </div>
+        <div class="project-visual" aria-hidden="true"><div class="camera-orbit"><div class="camera-glyph">◉</div></div></div>
+      </div>
+      <div class="project-facts">
+        <div class="project-fact"><strong>2006</strong><span>Camera model year</span></div>
+        <div class="project-fact"><strong>09</strong><span>Guide steps</span></div>
+        <div class="project-fact"><strong>30 min</strong><span>Estimated time</span></div>
+        <div class="project-fact"><strong>2</strong><span>Team members</span></div>
+      </div>
+    </div>
+
+    <div class="project-detail">
+      <div><div class="project-kicker">Project overview</div><h3>LCD screen assembly replacement</h3></div>
+      <div>
+        <p>The guide breaks the repair down into nine steps (remove battery and memory card, remove the lens, remove the grip, remove the body, remove the screen, remove the flash, remove the lens mount, remove the camera body, reassemble and test). Tool requirements, photos, actions and warnings are all included.</p>
+        <p><strong>Device:</strong> Nikon Coolpix S9 (2006)<br><strong>Repair:</strong> LCD screen assembly replacement<br><strong>Difficulty:</strong> Moderate<br><strong>Estimated time:</strong> 30 minutes<br><strong>Tools:</strong> Phillips #00 screwdriver and plastic pry tool</p>
+      </div>
+    </div>
+
+    <div class="process" aria-label="Repair process overview">
+      <article class="process-card"><div class="process-no">01 / Prepare</div><h4>Preparation</h4><p>Remove the battery and memory card, then work through the external screws and casing.</p></article>
+      <article class="process-card"><div class="process-no">02 / Replace</div><h4>LCD replacement</h4><p>Separate the casing, disconnect the ribbon cable, and remove and replace the LCD assembly.</p></article>
+      <article class="process-card"><div class="process-no">03 / Verify</div><h4>Reassembly and testing</h4><p>Reconnect components, reassemble the camera body, and check that the camera works.</p></article>
+    </div>
+
+    <div class="project-detail" style="margin-top:70px">
+      <div><div class="project-kicker">My role</div><h3>My contributions</h3></div>
+      <div class="contributions">
+        <article class="contribution"><div class="number">01 / EDITING</div><h4>Reviewing and proofreading</h4><p>I went through the project drafts, checked the content against the brief and made amendments to improve clarity and consistency. On 19th October I spent one hour reviewing and refining the proposal, followed by 30 minutes proofreading and applying the instructor's feedback.</p></article>
+        <article class="contribution"><div class="number">02 / REVISION</div><h4>Responding to feedback</h4><p>Our original battery replacement proposal was knocked back on the grounds that it was too simple. We changed the principal topic to LCD assembly replacement and resubmitted the proposal. I did a proof read on the revised version and tweaked the alternative topics.</p></article>
+        <article class="contribution"><div class="number">03 / TEAMWORK</div><h4>Team communication</h4><p>Our Team Charter set out the expectations around communication, how we'd divide tasks, internal deadlines, document collaboration and how we'd deal with any disagreements that arose. I put in the content, I did the drafting and I provided feedback as the project progressed.</p></article>
+        <article class="contribution"><div class="number">04 / RECORD-KEEPING</div><h4>Version control</h4><p>We had a version table which recorded project changes, member contributions, dates and time spent. That went a long way to making the work transparent and enabled a degree of accountability across the team.</p></article>
+      </div>
+    </div>
+
+    <div class="gallery-head"><h3>Repair guide screenshots</h3><span>Pages 01–09</span></div>
+    <p class="section-deck" style="margin-top:0;margin-bottom:24px">Screenshots from the nine-page Nikon Coolpix S9 repair guide, including its instructions, photographs, and safety notes.</p>
+    <div class="gallery">
+      <figure><a href="assets/actual-manual-step-1.png" target="_blank" rel="noopener noreferrer"><img src="assets/actual-manual-step-1.png" alt="Actual Nikon Coolpix S9 repair manual screenshot, page 1" loading="lazy"></a><figcaption><strong>Step 01</strong><span>Open guide ↗</span></figcaption></figure>
+      <figure><a href="assets/actual-manual-step-2.png" target="_blank" rel="noopener noreferrer"><img src="assets/actual-manual-step-2.png" alt="Actual Nikon Coolpix S9 repair manual screenshot, page 2" loading="lazy"></a><figcaption><strong>Step 02</strong><span>Open guide ↗</span></figcaption></figure>
+      <figure><a href="assets/actual-manual-step-3.png" target="_blank" rel="noopener noreferrer"><img src="assets/actual-manual-step-3.png" alt="Actual Nikon Coolpix S9 repair manual screenshot, page 3" loading="lazy"></a><figcaption><strong>Step 03</strong><span>Open guide ↗</span></figcaption></figure>
+      <figure><a href="assets/actual-manual-step-4.png" target="_blank" rel="noopener noreferrer"><img src="assets/actual-manual-step-4.png" alt="Actual Nikon Coolpix S9 repair manual screenshot, page 4" loading="lazy"></a><figcaption><strong>Step 04</strong><span>Open guide ↗</span></figcaption></figure>
+      <figure><a href="assets/actual-manual-step-5.png" target="_blank" rel="noopener noreferrer"><img src="assets/actual-manual-step-5.png" alt="Actual Nikon Coolpix S9 repair manual screenshot, page 5" loading="lazy"></a><figcaption><strong>Step 05</strong><span>Open guide ↗</span></figcaption></figure>
+      <figure><a href="assets/actual-manual-step-6.png" target="_blank" rel="noopener noreferrer"><img src="assets/actual-manual-step-6.png" alt="Actual Nikon Coolpix S9 repair manual screenshot, page 6" loading="lazy"></a><figcaption><strong>Step 06</strong><span>Open guide ↗</span></figcaption></figure>
+      <figure><a href="assets/actual-manual-step-7.png" target="_blank" rel="noopener noreferrer"><img src="assets/actual-manual-step-7.png" alt="Actual Nikon Coolpix S9 repair manual screenshot, page 7" loading="lazy"></a><figcaption><strong>Step 07</strong><span>Open guide ↗</span></figcaption></figure>
+      <figure><a href="assets/actual-manual-step-8.png" target="_blank" rel="noopener noreferrer"><img src="assets/actual-manual-step-8.png" alt="Actual Nikon Coolpix S9 repair manual screenshot, page 8" loading="lazy"></a><figcaption><strong>Step 08</strong><span>Open guide ↗</span></figcaption></figure>
+      <figure><a href="assets/actual-manual-step-9.png" target="_blank" rel="noopener noreferrer"><img src="assets/actual-manual-step-9.png" alt="Actual Nikon Coolpix S9 repair manual screenshot, page 9" loading="lazy"></a><figcaption><strong>Step 09</strong><span>Open guide ↗</span></figcaption></figure>
+    </div>
+
+    <div class="reflection-band">
+      <strong>Project summary</strong>
+      For this project, I had to consider what a reader would already know, organize the repair steps in order, and include photographs and warnings where they were needed.
+      <br><a class="external-cta" href="https://www.ifixit.com/Guide/Nikon+Coolpix+S9+LCD+Screen+Replacement/248715" target="_blank" rel="noopener noreferrer">View the published iFixit guide ↗</a>
+    </div>
+    <div class="project-detail" style="margin-top:44px">
+      <div><div class="project-kicker">Project reflection</div><h3>Revisions after feedback</h3></div>
+      <div>
+        <p>One of the problems we had was in the aftermath of the initial proposal being rejected. We changed the subject of the repair and resubmitted. I learned to take feedback on board as a means of improving the project and to be far more mindful of the client's requirements prior to submitting anything.</p>
+        <p>My strengths in this project have been attention to detail, reviewing the written work and spotting areas that needed clarification. I'd like to continue to work on my early stage planning and time management so that there is adequate time for review prior to deadline.</p>
+        <p>These are skills which are obviously of relevance to IT support and technical type roles where you're going to be documenting troubleshooting, explaining to non-technical people what's going on, keeping records and so on. I can absolutely use the same approach when I'm writing up technical reports, when I'm documenting processes and when I'm explaining solutions in the future in the various courses and in my professional work.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" aria-labelledby="portfolio-title">
+    <div class="section-head">
+      <div class="section-index"><strong>03 / Website</strong> ePortfolio build</div>
+      <div><h2 id="portfolio-title">ePortfolio<br><span class="serif-word">development</span></h2><p class="section-deck">This section covers the planning, organization, and design decisions behind this website.</p></div>
+    </div>
+    <div class="portfolio-grid">
+      <article class="portfolio-card"><div class="number">01 / AUDIENCE &amp; PURPOSE</div><h3>Audience and purpose</h3><p>I thought about what a potential employer would want to know: my background, what I'd done, the role I'd played and the skills that were demonstrated in the examples.</p></article>
+      <article class="portfolio-card"><div class="number">02 / ORGANIZATION</div><h3>Site organization</h3><p>I've structured the website with a home page, a Fast Fix project page, an ePortfolio project page and final reflections so that people can find what they're looking for without having to search through one long document.</p></article>
+      <article class="portfolio-card"><div class="number">03 / EVIDENCE</div><h3>Supporting evidence</h3><p>I used examples from the repair manual to back up the descriptions of technical writing, visual communication, safety instructions and revision rather than just making general statements.</p></article>
+      <article class="portfolio-card"><div class="number">04 / VISUAL COMMUNICATION</div><h3>Visual layout</h3><p>I used headings, short sections, page images and consistent styling to make it easier to scan and understand.</p></article>
+    </div>
+    <div class="project-detail" style="margin-top:55px">
+      <div><div class="project-kicker">Reflection &amp; application</div><h3>What I learned from building the site</h3></div>
+      <div>
+        <p>Building this portfolio required me to select examples from the course, explain my role in each one, and connect the work to skills that are relevant outside the classroom.</p>
+        <p>I've also learned that the way information is visually presented has a huge impact on how people use it. Good navigation, well-structured sections, and appropriate images can make a piece of writing far more accessible. I'm keen to keep developing my visual design skills and my ability to choose layouts that suit the document's purpose.</p>
+        <p>I can apply these skills when writing reports, presenting research, project documentation and all the various types of professional writing. I can of course keep this portfolio updated as I go through the rest of my course and as I gain further experience.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="reflections" aria-labelledby="reflections-title">
+    <div class="section-head">
+      <div class="section-index"><strong>04 / Reflections</strong> WRIT 2201</div>
+      <div><h2 id="reflections-title">Course<br><span class="serif-word">reflections</span></h2><p class="section-deck">My reflections on research, writing, revision, collaboration, and the skills developed throughout WRIT 2201.</p></div>
+    </div>
+    <div class="reflection-content">
+      <aside class="reflection-aside"><div class="project-kicker">Course summary</div><h3 style="font:650 1.45rem/1.15 var(--display);letter-spacing:-.05em;margin:0">Research, writing, and revision.</h3><p>The course emphasized audience, organization, feedback, and clear technical instructions.</p></aside>
+      <div class="reflection-list">
+        <article class="reflection-item"><div class="n">01</div><div><h3>How my understanding of communication changed</h3><p>Right through WRIT 2201 my understanding of research, of writing and of communication has grown. Prior to this course I mostly saw writing as a means of presenting information and explaining ideas. I now appreciate that effective communication also involves thinking about the audience, the purpose of the document, the way the information is organised and how the reader is going to interpret it.</p></div></article>
+        <article class="reflection-item"><div class="n">02</div><div><h3>Research, writing, and revision</h3><p>The Fast Fix project required us to get to grips with the Nikon Coolpix S9, work out how we'd go about repairing it and what tools we'd need, and of course to include all the safety warnings. I learned that research isn't just about gathering information; it's about assessing whether the information you've found is relevant and sufficiently detailed for the job in hand. Looking at the proposal and then responding to the feedback from the instructor demonstrated to me that the process of revision is a key element of producing quality work.</p></div></article>
+        <article class="reflection-item"><div class="n">03</div><div><h3>Teamwork</h3><p>Working with a partner was all about communication, co-ordinating tasks, giving and taking feedback and managing deadlines. Our Team Charter set out the expectations around responsibilities, communication, internal deadlines and how we would deal with disagreements. When the distribution of work was unequal at the outset of the term we had a chat about it and worked out a clearer division of tasks. That was a useful reminder that effective teamwork is all about accountability and open communication.</p></div></article>
+        <article class="reflection-item"><div class="n">04</div><div><h3>Challenges and what I learned</h3><p>Our original proposal didn't meet iFixit's expectations and Checkpoint 1 was submitted late. This showed us the importance of checking requirements early, setting internal deadlines, and leaving time for revisions. When a problem comes up, it is better to address it and make a plan than to ignore it.</p></div></article>
+        <article class="reflection-item"><div class="n">05</div><div><h3>Strengths and areas to develop</h3><p>My strengths are attention to detail, reviewing the written material and spotting where things need clarifying. I've also learned that editing and QC are in fact valuable things to do. I'd like to work on my planning and time management as well as my ability to explain technical stuff to people of all experience levels.</p></div></article>
+        <article class="reflection-item"><div class="n">06</div><div><h3>Applying these skills professionally</h3><p>Communication is important in technology roles. An IT support person would be doing a lot of writing in the course of their job, whether that's documenting the steps they take to resolve a problem for a user or explaining the solution to them. Technical teams will be writing reports, maintaining records, sharing project status and working together. The skills I developed in WRIT 2201 (research, clear technical writing, visual communication, editing/revising and working as part of a team) are all very much relevant to those sorts of roles.</p></div></article>
+        <article class="reflection-item"><div class="n">07</div><div><h3>Final thoughts</h3><p>WRIT 2201 taught me that effective communication is about more than just getting the facts right. It's about making the information clear, useful and suitable for the people you're communicating with. The Fast Fix project gave me a real opportunity to work on technical communication and collaboration and this ePortfolio has allowed me to present my work and reflect on what I've learned. I plan to continue to develop these skills as part of my progression through university and into my future career.</p></div></article>
+      </div>
+    </div>
+    <div class="thanks" id="contact">
+      <div><h3>Hunain Sheikh</h3><p>York University · WRIT 2201 · Fall 2026</p></div>
+      <a class="back-top" href="#home" aria-label="Back to top">↑</a>
+    </div>
+  </section>
 </main>
-<footer>Hunain Sheikh · York University · WRIT 2201 · Fall 2026</footer>
+<footer><div class="footer-inner"><span class="signature">HUNAIN SHEIKH · WRIT 2201 PORTFOLIO</span><span>Made for WRIT 2201 · 2026</span></div></footer>
+<script>
+(() => {
+  const progress = document.querySelector('.progress');
+  const updateProgress = () => {
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+    const amount = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+    progress.style.width = `${Math.min(100, Math.max(0, amount))}%`;
+  };
+  updateProgress();
+  window.addEventListener('scroll', updateProgress, { passive: true });
+
+  const revealTargets = document.querySelectorAll(
+    '.hero-copy, .hero-art, section > .section-head, .about-layout, .project-shell, .project-detail, .process-card, .contribution, .gallery figure, .reflection-band, .portfolio-card, .reflection-item, .thanks'
+  );
+  revealTargets.forEach((item) => item.classList.add('reveal'));
+  if ('IntersectionObserver' in window) {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+    revealTargets.forEach((item) => revealObserver.observe(item));
+
+    const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
+    const sections = document.querySelectorAll('main section[id]');
+    const activeObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          navLinks.forEach((link) => {
+            if (link.getAttribute('href') === `#${entry.target.id}`) {
+              link.setAttribute('aria-current', 'location');
+            } else if (link.getAttribute('href') !== '#contact') {
+              link.removeAttribute('aria-current');
+            }
+          });
+        }
+      });
+    }, { rootMargin: '-32% 0px -60% 0px' });
+    sections.forEach((section) => activeObserver.observe(section));
+  } else {
+    revealTargets.forEach((item) => item.classList.add('visible'));
+  }
+})();
+</script>
 </body>
 </html>
